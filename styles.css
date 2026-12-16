@@ -155,3 +155,12 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+.talk-photo {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  object-position: center 68%;
+  border-radius: 6px;
+}
