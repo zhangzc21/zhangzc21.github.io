@@ -155,11 +155,6 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
-.talk-date {
-  color: #525c69;
-  font-size: 0.9em;
-}
-
 .talk-photo {
   display: block;
   width: 100%;
