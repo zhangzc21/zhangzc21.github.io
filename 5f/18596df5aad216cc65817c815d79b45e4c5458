@@ -1,0 +1,19 @@
+index.html
+  s_5fb92d680aaceb::t_25c5f50c20bf00 291
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5f18596df5aad216cc65817c815d79b45e4c5458",
+  "prompts": {},
+  "sessions": {
+    "s_5fb92d680aaceb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fec5f-0aaa-7191-9acc-b8494dca3af0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zhangzicheng6 <zhangzicheng6@jd.com>"
+    }
+  }
+}
