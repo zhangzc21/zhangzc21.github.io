@@ -1,0 +1,21 @@
+styles.css
+  s_5fb92d680aaceb::t_c89aa70a9a1944 158-162,166
+index.html
+  s_5fb92d680aaceb::t_c89aa70a9a1944 9,292,297
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "878631425606a1b4a71f6843759485fcf5e33584",
+  "prompts": {},
+  "sessions": {
+    "s_5fb92d680aaceb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fec5f-0aaa-7191-9acc-b8494dca3af0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zhangzicheng6 <zhangzicheng6@jd.com>"
+    }
+  }
+}
